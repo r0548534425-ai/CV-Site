@@ -1,0 +1,14 @@
+C:\Users\user1\Downloads\תכנות\תכנות ו\פרקטיקוד\פרקטיקוד 5\Solution\Solution\bin\Debug\net8.0\Solution.exe
+C:\Users\user1\Downloads\תכנות\תכנות ו\פרקטיקוד\פרקטיקוד 5\Solution\Solution\bin\Debug\net8.0\Solution.deps.json
+C:\Users\user1\Downloads\תכנות\תכנות ו\פרקטיקוד\פרקטיקוד 5\Solution\Solution\bin\Debug\net8.0\Solution.runtimeconfig.json
+C:\Users\user1\Downloads\תכנות\תכנות ו\פרקטיקוד\פרקטיקוד 5\Solution\Solution\bin\Debug\net8.0\Solution.dll
+C:\Users\user1\Downloads\תכנות\תכנות ו\פרקטיקוד\פרקטיקוד 5\Solution\Solution\bin\Debug\net8.0\Solution.pdb
+C:\Users\user1\Downloads\תכנות\תכנות ו\פרקטיקוד\פרקטיקוד 5\Solution\Solution\obj\Debug\net8.0\Solution.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user1\Downloads\תכנות\תכנות ו\פרקטיקוד\פרקטיקוד 5\Solution\Solution\obj\Debug\net8.0\Solution.AssemblyInfoInputs.cache
+C:\Users\user1\Downloads\תכנות\תכנות ו\פרקטיקוד\פרקטיקוד 5\Solution\Solution\obj\Debug\net8.0\Solution.AssemblyInfo.cs
+C:\Users\user1\Downloads\תכנות\תכנות ו\פרקטיקוד\פרקטיקוד 5\Solution\Solution\obj\Debug\net8.0\Solution.csproj.CoreCompileInputs.cache
+C:\Users\user1\Downloads\תכנות\תכנות ו\פרקטיקוד\פרקטיקוד 5\Solution\Solution\obj\Debug\net8.0\Solution.dll
+C:\Users\user1\Downloads\תכנות\תכנות ו\פרקטיקוד\פרקטיקוד 5\Solution\Solution\obj\Debug\net8.0\refint\Solution.dll
+C:\Users\user1\Downloads\תכנות\תכנות ו\פרקטיקוד\פרקטיקוד 5\Solution\Solution\obj\Debug\net8.0\Solution.pdb
+C:\Users\user1\Downloads\תכנות\תכנות ו\פרקטיקוד\פרקטיקוד 5\Solution\Solution\obj\Debug\net8.0\Solution.genruntimeconfig.cache
+C:\Users\user1\Downloads\תכנות\תכנות ו\פרקטיקוד\פרקטיקוד 5\Solution\Solution\obj\Debug\net8.0\ref\Solution.dll
